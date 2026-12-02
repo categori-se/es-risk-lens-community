@@ -1,0 +1,12 @@
+.project-participants,.project-participant-detail {min-width:0;}
+.project-participant-list {list-style:none;margin:0;padding:0;border-top:1px solid var(--line,#ccd8cf);}
+.project-participant-row {display:grid;grid-template-columns:minmax(12rem,1.1fr) minmax(14rem,1.5fr) minmax(8rem,.6fr);gap:.75rem;align-items:center;padding:.55rem .35rem;border-bottom:1px solid var(--line,#ccd8cf);overflow-wrap:anywhere;}
+.project-participant-row small {display:block;color:var(--muted,#596a60);font-size:.85rem;}
+.project-participant-row a {display:inline-flex;align-items:center;min-height:44px;}
+.project-participant-detail h2 {font-size:1.1rem;margin:1.2rem 0 .5rem;}
+.project-participant-detail p,.project-participant-detail li {overflow-wrap:anywhere;}
+.project-participant-detail code {white-space:normal;}
+.project-participant-role-list {padding-left:1.3rem;}
+.project-participant-role-list>li {padding-block:.4rem;border-bottom:1px solid var(--line,#ccd8cf);}
+.project-participants a:focus-visible,.project-participant-detail a:focus-visible {outline:3px solid var(--green,#17613e);outline-offset:3px;}
+@media(max-width:700px){.project-participant-row {grid-template-columns:minmax(0,1fr);gap:.25rem;padding-block:.6rem;}.project-participant-row a {min-height:44px;}}

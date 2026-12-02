@@ -1,0 +1,46 @@
+.workspace-jupyter-viewer {--wj-line:var(--line,#d4dcd8);--wj-ink:var(--ink,#20302d);--wj-muted:var(--muted,#64726d);--wj-surface:var(--surface,#fff);--wj-soft:var(--surface-2,#f4f6f5);font:14px/1.65 var(--app-font-sans,system-ui,sans-serif);color:var(--wj-ink);min-width:0;}
+.workspace-jupyter-viewer * {box-sizing:border-box;}
+.workspace-jupyter-viewer [hidden] {display:none!important;}
+.wj-document {min-width:0;padding:8px 0;}
+.wj-cell {min-width:0;margin:0 0 22px;}
+.wj-markdown {margin-left:84px;max-width:100%;overflow-wrap:anywhere;}
+.workspace-jupyter-viewer .wj-markdown :is(h1,h2,h3,h4,h5,h6) {max-width:none;line-height:1.3;margin:22px 0 10px;font-weight:650;overflow-wrap:anywhere;}
+.workspace-jupyter-viewer .wj-markdown h1 {font-size:26px;padding-bottom:8px;border-bottom:1px solid var(--wj-line);}
+.workspace-jupyter-viewer .wj-markdown h2 {font-size:21px;padding-bottom:6px;border-bottom:1px solid var(--wj-line);}
+.workspace-jupyter-viewer .wj-markdown h3 {font-size:17px;}
+.workspace-jupyter-viewer .wj-markdown :is(h4,h5,h6) {font-size:14px;}
+.workspace-jupyter-viewer .wj-markdown p {max-width:none;margin:8px 0 12px;white-space:pre-line;}
+.wj-markdown :is(ul,ol) {padding-left:24px;margin:8px 0 14px;}
+.wj-markdown li {margin:3px 0;}
+.wj-markdown blockquote {border-left:3px solid var(--wj-line);margin:12px 0;padding:0 14px;color:var(--wj-muted);}
+.wj-markdown a {color:var(--green,#14634c);text-underline-offset:3px;}
+.wj-markdown a:focus-visible {outline:2px solid var(--green,#14634c);outline-offset:2px;}
+.wj-markdown :is(code,kbd) {padding:2px 5px;border-radius:4px;background:var(--wj-soft);font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;}
+.wj-markdown hr {border:0;border-top:1px solid var(--wj-line);margin:16px 0;}
+.wj-input-row,.wj-output-row {display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;min-width:0;align-items:start;}
+.wj-prompt {padding:9px 0 0;color:var(--wj-muted);font:11px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:nowrap;text-align:right;user-select:none;}
+.wj-source {min-width:0;border:1px solid var(--wj-line);border-radius:5px;background:var(--wj-soft);overflow:hidden;}
+.workspace-jupyter-viewer .wj-code {margin:0;max-width:none;overflow:auto;padding:10px 12px;background:var(--wj-soft);color:var(--wj-ink);white-space:pre;font:12px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;tab-size:4;}
+.wj-code code {padding:0;background:transparent;font:inherit;}
+.wj-syntax-editor {min-height:45px;}
+.wj-token-comment {color:var(--muted,#64726d);font-style:italic;}
+.wj-token-string {color:light-dark(#166237,#99d6b1);}
+.wj-token-keyword {color:light-dark(#85409c,#d7a5ec);}
+.wj-token-number {color:light-dark(#165c96,#8bc4f0);}
+.wj-outputs {margin-top:4px;min-width:0;}
+.wj-output-row {margin-top:5px;}
+.wj-output-body {min-width:0;overflow:hidden;}
+.workspace-jupyter-viewer :is(.wj-stream,.wj-error,.wj-plain,.wj-raw) {max-width:none;margin:0;padding:5px 8px;background:transparent;white-space:pre-wrap;overflow:auto;overflow-wrap:anywhere;color:var(--wj-ink);font:12px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;}
+.workspace-jupyter-viewer .wj-error,.workspace-jupyter-viewer .wj-stderr {color:light-dark(#a64135,#ffb0a6);background:color-mix(in srgb,currentColor 5%,var(--wj-surface));border-radius:4px;}
+.wj-image {display:block;max-width:100%;height:auto;margin:8px 0;}
+.wj-rich-frame {display:block;width:100%;max-width:100%;min-height:96px;margin:5px 0;border:0;background:var(--wj-surface);resize:vertical;overflow:auto;}
+.wj-table-scroll {max-width:100%;overflow:auto;margin:12px 0;}
+.wj-markdown table {border-collapse:collapse;width:auto;max-width:100%;font-size:13px;}
+.wj-markdown :is(th,td) {padding:6px 12px;border:1px solid var(--wj-line);text-align:left;vertical-align:top;}
+.wj-markdown th {background:var(--wj-soft);font-weight:650;}
+.wj-markdown tbody tr:nth-child(even) {background:var(--wj-soft);}
+.workspace-jupyter-viewer :is(.wj-stale,.wj-output-note) {max-width:none;color:var(--wj-muted);font-size:12px;line-height:1.5;}
+.workspace-jupyter-viewer .wj-stale {margin:0 0 16px;padding:9px 12px;border-left:3px solid var(--green,#14634c);background:var(--wj-soft);}
+.workspace-jupyter-viewer .wj-output-note {margin:4px 0;padding:4px 8px;}
+.wj-image-placeholder {font-size:12px;color:var(--wj-muted);}
+@media(max-width:650px) {.wj-input-row,.wj-output-row {grid-template-columns:54px minmax(0,1fr);gap:5px;}.wj-markdown {margin-left:0;}.wj-prompt {font-size:10px;}.workspace-jupyter-viewer .wj-code {padding:8px;font-size:11px;}.workspace-jupyter-viewer .wj-markdown h1 {font-size:23px;}.workspace-jupyter-viewer .wj-markdown h2 {font-size:19px;}.wj-cell {margin-bottom:17px;}.workspace-jupyter-viewer .wj-plain {padding-inline:2px;}}

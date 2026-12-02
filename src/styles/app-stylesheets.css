@@ -1,0 +1,22 @@
+[data-app-stylesheet-manager]{display:grid;gap:12px;max-width:1100px;margin:0 auto;padding:16px;color:inherit}
+[data-app-stylesheet-manager] h2,[data-app-stylesheet-manager] h3,[data-app-stylesheet-manager] p{margin:0 0 8px}
+[data-app-stylesheet-manager] h2{font-size:1.3rem}
+[data-app-stylesheet-manager] h3{font-size:1rem}
+[data-app-stylesheet-manager] section{display:grid;gap:10px;min-width:0}
+[data-app-stylesheet-manager] label{display:grid;gap:5px;font-size:.9rem}
+[data-app-stylesheet-manager] input,[data-app-stylesheet-manager] select,[data-app-stylesheet-manager] textarea,[data-app-stylesheet-manager] button{box-sizing:border-box;min-height:44px;max-width:100%;font:inherit}
+[data-app-stylesheet-manager] input,[data-app-stylesheet-manager] select,[data-app-stylesheet-manager] textarea{width:100%;padding:8px}
+[data-app-stylesheet-manager] textarea{font-family:ui-monospace,monospace;line-height:1.5;resize:vertical}
+[data-app-stylesheet-manager] .ew-toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+[data-app-stylesheet-manager] .ew-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+[data-app-style-profiles] .ew-records{display:grid;gap:0;padding:0;margin:0;list-style:none}
+[data-app-style-profiles] .ew-record{display:grid;grid-template-columns:minmax(140px,1fr) auto minmax(180px,1.5fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid currentColor}
+[data-app-style-profiles] .ew-record>button:first-child{text-align:left}
+[data-app-style-stack]{margin:0;padding-left:24px}
+[data-app-style-stack]>li{padding:6px 0;overflow-wrap:anywhere}
+[data-app-style-history]{max-height:360px;overflow:auto;padding-left:24px}
+[data-app-style-history]>li{padding:6px 0;overflow-wrap:anywhere}
+[data-app-style-preview] iframe{box-sizing:border-box;width:100%;min-height:340px;border:1px solid currentColor}
+[data-app-style-source-pin],[data-app-style-status]{overflow-wrap:anywhere}
+[data-app-stylesheet-manager] :focus-visible{outline:3px solid currentColor;outline-offset:2px}
+@media(max-width:760px){[data-app-stylesheet-manager]{padding:12px}[data-app-style-profiles] .ew-record,[data-app-stylesheet-manager] .ew-grid{grid-template-columns:minmax(0,1fr)}}

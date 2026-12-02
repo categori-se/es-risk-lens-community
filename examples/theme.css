@@ -1,0 +1,24 @@
+/* Authored presentation example. No external fonts, images or scripts. */
+:scope {
+  --app-accent: #175d7a;
+  --app-accent-soft: #e2f0f5;
+  --app-on-accent: #ffffff;
+  --green: #175d7a;
+  --green-soft: #e2f0f5;
+  --focus-ring: 0 0 0 3px #175d7a55;
+}
+
+.local-main-navigation a {
+  text-underline-offset: 0.2em;
+}
+
+@media (prefers-color-scheme: dark) {
+  :scope {
+    --app-accent: #89cfe6;
+    --app-accent-soft: #153541;
+    --app-on-accent: #102832;
+    --green: #89cfe6;
+    --green-soft: #153541;
+    --focus-ring: 0 0 0 3px #89cfe655;
+  }
+}

@@ -1,0 +1,63 @@
+.app-console-host[hidden],.app-console[hidden]{display:none!important}
+.app-console-discovery{position:relative;margin:10px 16px;font:12px/1.5 var(--app-font-sans,system-ui,sans-serif);color:var(--app-text-muted,#526056)}
+.app-console-discovery>summary{display:inline-flex;align-items:center;min-height:36px;padding:5px 9px;border:1px solid var(--app-border,#d3d9d4);border-radius:4px;background:var(--app-surface,#fff);color:var(--app-text,#1b211d);cursor:pointer;list-style:none;gap:6px}
+.app-console-discovery>summary::-webkit-details-marker{display:none}
+.app-console-discovery>summary::after{content:'⌄';font-size:12px}
+.app-console-discovery[open]>summary::after{content:'⌃'}
+.app-console-discovery [data-app-console-launcher]{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:100%;min-height:44px;margin-top:5px;padding:7px 10px;border:1px solid var(--app-border-strong,#b8bfb9);border-radius:4px;background:var(--app-surface,#fff);color:var(--app-text,#1b211d);font:inherit;cursor:pointer;text-align:left}
+.app-console-discovery [data-app-console-launcher] kbd,.app-console-discovery [data-app-console-launcher] small{color:var(--app-text-muted,#526056);font:11px/1.5 ui-monospace,monospace;white-space:nowrap}
+.app-console-discovery :focus-visible{outline:2px solid var(--app-accent,#165c3a);outline-offset:2px}
+body[data-app-console-open=true]{padding-bottom:var(--app-console-height,340px);scroll-padding-bottom:var(--app-console-height,340px)}
+html:has(body[data-app-console-open=true]){scroll-padding-bottom:var(--app-console-height,340px)}
+.app-console{--console-bg:var(--app-surface,#fff);--console-panel:var(--app-background,#f6f3ed);--console-ink:var(--app-text,#1b211d);--console-muted:var(--app-text-muted,#526056);--console-line:var(--app-border-strong,#b8bfb9);--console-accent:var(--app-accent,#165c3a);position:fixed;z-index:90;inset:auto 0 0;display:flex;flex-direction:column;height:var(--app-console-height,340px);max-height:70vh;max-height:70dvh;min-height:190px;border-top:2px solid var(--console-line);box-shadow:0 -5px 18px rgb(0 0 0 / .12);background:var(--console-bg);color:var(--console-ink);font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;box-sizing:border-box;text-align:left}
+.app-console *{box-sizing:border-box;min-width:0}
+.app-console-header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 14px;border-bottom:1px solid var(--console-line);background:var(--console-panel);font:13px/1.4 var(--app-font-sans,system-ui,sans-serif)}
+.app-console-heading{display:flex;align-items:baseline;gap:14px;overflow:hidden}
+.app-console-heading strong{flex-shrink:0;white-space:nowrap;font-size:13px;font-weight:650}
+.app-console-context{flex:1;min-width:0;color:var(--console-muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-console-tools{display:flex;align-items:center;gap:5px;flex-shrink:0}
+.app-console-size-label{display:flex;align-items:center;gap:6px;color:var(--console-muted);font-size:12px}
+.app-console button,.app-console select{border:1px solid var(--console-line);border-radius:4px;background:var(--console-bg);color:var(--console-ink);font:inherit;min-height:36px;padding:5px 9px;cursor:pointer;margin:0}
+.app-console select{padding:5px 7px}
+.app-console button:hover:enabled{border-color:var(--console-accent);background:var(--console-panel)}
+.app-console button:disabled{opacity:.6;cursor:wait}
+.app-console :focus-visible{outline:2px solid var(--console-accent);outline-offset:2px}
+.app-console-log{flex:1;overflow:auto;overscroll-behavior:contain;min-height:30px;padding:9px 16px;scrollbar-gutter:stable}
+.app-console-entry{margin:0 0 7px;padding:0;border:0;background:transparent;color:inherit;font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;max-height:none;overflow:visible}
+.app-console-command{color:var(--console-accent);font-weight:600;margin-top:11px;margin-bottom:4px}
+.app-console-welcome{color:var(--console-muted)}
+.app-console-error{color:var(--app-danger,#a32c2c)}
+.app-console-completions{flex-shrink:0;border-top:1px solid var(--console-line);padding:5px 16px;max-height:58px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;color:var(--console-muted);background:var(--console-panel)}
+.app-console-completions[hidden]{display:none}
+.app-console-form{display:flex;align-items:center;gap:9px;flex-shrink:0;padding:6px 14px;border-top:1px solid var(--console-line);margin:0}
+.app-console-prompt{color:var(--console-accent);font-weight:600;flex-shrink:0;margin:0}
+.app-console input{flex:1;width:0;min-height:38px;padding:6px;border:1px solid transparent;border-radius:3px;background:var(--console-bg);color:var(--console-ink);font:inherit;box-shadow:none}
+.app-console input::placeholder{color:var(--console-muted);opacity:1}
+.app-console input[readonly]{opacity:.75}
+.app-console-form button{font-size:12px;min-width:48px}
+.app-console-footer{display:flex;justify-content:space-between;gap:12px;flex-shrink:0;padding:0 16px 5px;color:var(--console-muted);font-size:11px}
+@media(prefers-color-scheme:dark){.app-console{--console-bg:var(--app-surface,#171b20);--console-panel:var(--app-background,#101316);--console-ink:var(--app-text,#f2f5f3);--console-muted:var(--app-text-muted,#aeb8b3);--console-line:var(--app-border-strong,#43505a);--console-accent:var(--app-accent,#78c997)}.app-console-error{color:var(--app-danger,#ee8f8f)}}
+@media(max-width:700px){.app-console-header{align-items:flex-start;flex-wrap:wrap;padding:5px 9px;gap:3px}.app-console-heading{flex-basis:100%;justify-content:space-between;gap:10px;min-height:22px}.app-console-tools{justify-content:flex-end;width:100%;gap:5px}.app-console-tools button,.app-console-tools select{min-height:40px}.app-console-log{padding:8px 10px}.app-console-form{padding:5px 9px;gap:5px}.app-console input{font-size:16px;min-height:42px}.app-console-footer{padding:0 10px 5px;font-size:10px}.app-console-footer [data-app-console-status]{white-space:nowrap}.app-console{min-height:230px}}
+@media(max-height:420px){.app-console{min-height:150px}.app-console-header{flex-wrap:nowrap}.app-console-heading{flex-basis:auto}.app-console-context,.app-console-size-label,.app-console-footer{display:none}.app-console-tools{width:auto}.app-console-tools button{min-height:32px}}
+.app-console-completions {max-height:150px;padding:4px 10px;white-space:normal;}
+.app-console-completions button {display:grid;grid-template-columns:minmax(110px,.6fr) minmax(0,1fr);gap:10px;align-items:center;width:100%;min-height:36px;border:0;border-radius:3px;padding:5px 8px;text-align:left;background:transparent;font-size:12px;}
+.app-console-completions button strong {font-weight:600;}
+.app-console-completions button span {font-family:var(--app-font-sans,system-ui,sans-serif);color:var(--console-muted);}
+.app-console-completions button[aria-selected=true] {background:var(--app-accent-soft,#e3f0e8);outline:1px solid var(--console-accent);outline-offset:-1px;}
+@media(max-width:600px){.app-console-completions {max-height:126px;}.app-console-completions button {grid-template-columns:minmax(0,1fr);gap:1px;min-height:40px;}.app-console-completions button span {display:none;}}
+/* Present command choices as a picker, distinct from transcript output. */
+.app-console-suggestion-menu[hidden] {display:none!important;}
+.app-console-suggestion-menu {flex:0 1 auto;min-height:0;margin:4px 10px 6px;border:1px solid var(--console-line);border-radius:6px;background:var(--console-panel);overflow:hidden;}
+.app-console-suggestion-menu > header {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 9px;border-bottom:1px solid var(--console-line);font:12px/1.4 var(--app-font-sans,system-ui,sans-serif);}
+.app-console-suggestion-menu > header strong {color:var(--console-accent);font-weight:650;}
+.app-console-suggestion-menu > header span {color:var(--console-muted);font-size:11px;}
+.app-console-suggestion-menu .app-console-completions {display:grid;gap:4px;max-height:150px;padding:5px;border-top:0;}
+.app-console-suggestion-menu .app-console-completions[hidden] {display:none;}
+.app-console-suggestion-menu .app-console-completions button {grid-template-columns:minmax(100px,.55fr) minmax(0,1fr) auto;min-height:40px;padding:6px 9px;border:1px solid var(--console-line);border-radius:4px;background:var(--console-bg);cursor:pointer;}
+.app-console-suggestion-menu .app-console-completions button:is(:hover,[aria-selected=true]) {border-color:var(--console-accent);background:var(--app-accent-soft,#e3f0e8);}
+.app-console-suggestion-menu .app-console-completions .console-suggestion-insert {font-size:11px;color:var(--console-accent);white-space:nowrap;}
+.app-console-suggestion-menu > p {margin:0;padding:10px;font:12px/1.4 var(--app-font-sans,system-ui,sans-serif);color:var(--console-muted);}
+@media(max-width:600px){.app-console-suggestion-menu {margin-inline:8px;}.app-console-suggestion-menu > header {gap:6px;}.app-console-suggestion-menu > header span {font-size:10px;}.app-console-suggestion-menu .app-console-completions {max-height:126px;}.app-console-suggestion-menu .app-console-completions button {grid-template-columns:minmax(0,1fr) auto;}.app-console-suggestion-menu .app-console-completions .console-suggestion-description {display:none;}.app-console-suggestion-menu .app-console-completions .console-suggestion-insert {display:inline;}}
+.app-console-suggestion-menu {display:flex;flex-direction:column;}
+.app-console-suggestion-menu > header {flex-shrink:0;}
+.app-console-suggestion-menu .app-console-completions {flex:1 1 auto;min-height:0;overflow:auto;}

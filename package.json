@@ -1,0 +1,35 @@
+{
+  "name": "@categori/es-risk-lens-community",
+  "version": "0.2.0-preview.1",
+  "private": false,
+  "type": "module",
+  "description": "Local application and command line for environmental and social risk review, evidence and management planning.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/categori-se/es-risk-lens-community.git"
+  },
+  "homepage": "https://categori-se.github.io/es-risk-lens-community/",
+  "scripts": {
+    "start": "node server/local-workspace.mjs",
+    "local": "node server/local-workspace.mjs",
+    "cli": "node bin/risk-lens.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:installation": "node tools/check-installation.mjs"
+  },
+  "dependencies": {
+    "@categori/es-risk-lens-core": "git+https://github.com/categori-se/es-risk-lens-core.git#915f9c6065ecc151212ed316024fc6660890b108"
+  },
+  "overrides": {
+    "exceljs": {
+      "uuid": "11.1.1"
+    }
+  },
+  "files": [
+    "third-party/",
+    "SOURCE-MANIFEST.json"
+  ]
+}

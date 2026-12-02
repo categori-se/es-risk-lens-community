@@ -1,0 +1,23 @@
+{
+  "schema": "risk-lens-reference-composition-brief-v1",
+  "purpose": "Authored customization brief; not automatically imported as app settings. Contains no project records and grants no authority.",
+  "organization": {
+    "displayName": "Example environmental and social practice"
+  },
+  "presentation": {
+    "applicationId": "risk-lens",
+    "stylesheetExample": "examples/theme.css",
+    "density": "compact details",
+    "accessibility": "keyboard access, visible focus, readable light/dark contrast"
+  },
+  "workflow": {
+    "startingData": "empty",
+    "projectRecords": "supplied by the operator through authorized intake",
+    "requirements": "operator-supplied permitted definitions",
+    "ai": "off until explicitly configured"
+  },
+  "deployment": {
+    "default": "single-owner loopback service",
+    "privateDataLocation": "operator-selected directory outside application source"
+  }
+}

@@ -1,0 +1,5 @@
+.workspace-code-editor{position:relative;width:100%;min-width:0;min-height:180px;height:100%;color:var(--ink);background:var(--surface);font-family:var(--font-mono,monospace)}
+.workspace-code-editor-compact{min-height:42px;height:auto}
+.workspace-code-fallback{display:block;box-sizing:border-box;resize:vertical;width:100%;height:100%;min-height:inherit;margin:0;padding:10px 12px;border:0;border-radius:0;background:var(--surface);color:var(--ink);font:13px/21px var(--font-mono,monospace);tab-size:2;white-space:pre-wrap;overflow-wrap:normal}
+.workspace-code-editor .monaco-editor{font-family:var(--font-mono,monospace)}
+.workspace-code-editor textarea.inputarea{min-height:0!important;border:0!important;padding:0!important;margin:0!important;box-shadow:none!important}

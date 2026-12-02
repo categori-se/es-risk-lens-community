@@ -1,0 +1,13 @@
+.workspace-search {box-sizing:border-box;width:min(42rem,calc(100vw - 2rem));max-height:80vh;padding:16px;border:1px solid #9cae9f;border-radius:8px;background:var(--app-surface,var(--theme-background,#fff));color:var(--app-text,var(--theme-foreground,#173626));}
+.workspace-search::backdrop {background:rgb(0 0 0 / .35);}
+.workspace-search form {display:flex;align-items:end;gap:8px;}
+.workspace-search label {flex:1;display:grid;gap:4px;}
+.workspace-search input,.workspace-search button {box-sizing:border-box;min-height:44px;font:inherit;}
+.workspace-search input {width:100%;}
+.workspace-search p {font-size:.9rem;}
+.workspace-search ul {list-style:none;margin:0;padding:0;max-height:50vh;overflow:auto;}
+.workspace-search li+li {border-top:1px solid var(--app-border,#ccd5ce);}
+.workspace-search li a {display:grid;gap:3px;padding:10px;min-height:44px;box-sizing:border-box;color:inherit;text-decoration:none;overflow-wrap:anywhere;}
+.workspace-search li span {font-size:.9rem;}
+.workspace-search :is(input,button) {border:1px solid var(--app-border,#9cae9f);border-radius:5px;background:var(--app-surface-raised,#f8f6f1);color:inherit;padding:8px;}
+.workspace-search li a:hover,.workspace-search li a:focus-visible {background:var(--app-accent-soft,#e3f0e8);outline:2px solid var(--app-accent,#165c3a);outline-offset:-2px;}

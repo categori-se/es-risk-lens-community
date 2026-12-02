@@ -1,0 +1,99 @@
+:root {
+  --app-theme-font-sans:
+    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --app-theme-font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+
+  --app-theme-background-light: #f6f3ed;
+  --app-theme-surface-light: #ffffff;
+  --app-theme-surface-raised-light: #f8f6f1;
+  --app-theme-text-light: #1b211d;
+  --app-theme-text-muted-light: #677069;
+  --app-theme-border-light: #ded8ce;
+  --app-theme-border-strong-light: #c8bfb2;
+  --app-theme-accent-light: #165c3a;
+  --app-theme-accent-soft-light: #e3f0e8;
+  --app-theme-warning-light: #875412;
+  --app-theme-warning-soft-light: #fbeddc;
+  --app-theme-danger-light: #b94848;
+  --app-theme-danger-soft-light: #f8e4e1;
+  --app-theme-info-light: #2e7885;
+  --app-theme-info-soft-light: #e0f1f3;
+  --app-theme-note-light: #6d5578;
+  --app-theme-note-soft-light: #eee7f1;
+  --app-theme-brand-light: #2a241f;
+  --app-theme-shadow-light: 0 14px 36px rgba(48, 40, 32, 0.09);
+
+  --app-theme-background-dark: #101316;
+  --app-theme-surface-dark: #171b20;
+  --app-theme-surface-raised-dark: #20262d;
+  --app-theme-text-dark: #f2f5f3;
+  --app-theme-text-muted-dark: #aeb8b3;
+  --app-theme-border-dark: #2d353d;
+  --app-theme-border-strong-dark: #43505a;
+  --app-theme-accent-dark: #78c997;
+  --app-theme-accent-soft-dark: #183126;
+  --app-theme-warning-dark: #e5b86f;
+  --app-theme-warning-soft-dark: #352a17;
+  --app-theme-danger-dark: #ee8f8f;
+  --app-theme-danger-soft-dark: #382126;
+  --app-theme-info-dark: #82c7d2;
+  --app-theme-info-soft-dark: #16313a;
+  --app-theme-note-dark: #baa9df;
+  --app-theme-note-soft-dark: #28283c;
+  --app-theme-brand-dark: #0b0e11;
+  --app-theme-shadow-dark: 0 18px 48px rgba(0, 0, 0, 0.34);
+
+  --app-theme-on-accent-light: #ffffff;
+  --app-theme-on-accent-dark: #101e17;
+  --app-theme-color-scheme-dark: dark;
+}
+
+:root,
+[data-app-theme] {
+  --bg: var(--app-background);
+  --surface: var(--app-surface);
+  --surface-2: var(--app-surface-raised);
+  --ink: var(--app-text);
+  --muted: var(--app-text-muted);
+  --line: var(--app-border);
+  --line-strong: var(--app-border-strong);
+  --green: var(--app-accent);
+  --green-soft: var(--app-accent-soft);
+  --amber: var(--app-warning);
+  --amber-soft: var(--app-warning-soft);
+  --red: var(--app-danger);
+  --red-soft: var(--app-danger-soft);
+  --teal: var(--app-info);
+  --teal-soft: var(--app-info-soft);
+  --plum: var(--app-note);
+  --plum-soft: var(--app-note-soft);
+  --charcoal: var(--app-brand);
+  --shadow: var(--app-shadow);
+  --font-sans: var(--app-font-sans);
+  --font-mono: var(--app-font-mono);
+  --radius-sm: var(--app-radius-small);
+  --radius-md: var(--app-radius-medium);
+  --focus-ring: var(--app-focus-ring);
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}

@@ -1,0 +1,312 @@
+/* Common sizing and rhythm for interactive workspaces. */
+:root {
+  --ui-control-height: 40px;
+  --ui-control-radius: 6px;
+  --ui-gap: 8px;
+  --ui-panel-padding: 16px;
+}
+
+body .route-app :is(.primary-action, .secondary-action, .icon-action, .icon-button, .workspace-favorite),
+.local-workspace-page :is(.local-workspace, .project-ai, .framework-workspace, .engagement-workspace, .pl-workspace) button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--ui-control-height);
+  padding: 8px 12px;
+  border-radius: var(--ui-control-radius);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  vertical-align: middle;
+}
+body .route-app :is(.icon-action, .icon-button, .workspace-favorite) {
+  width: var(--ui-control-height);
+  height: var(--ui-control-height);
+  flex: 0 0 var(--ui-control-height);
+  padding: 0;
+}
+body .route-app :is(.primary-action, .secondary-action) svg {flex-shrink: 0; width: 18px; height: 18px;}
+body .route-app :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]), select) {
+  box-sizing: border-box;
+  min-height: var(--ui-control-height);
+  padding: 8px 10px;
+  font-size: 14px;
+  line-height: 1.4;
+  border-radius: var(--ui-control-radius);
+}
+body .route-app :is(.route-title-actions, .scoped-actions, .launcher-actions, .repository-heading-actions) {
+  align-items: center;
+  gap: var(--ui-gap);
+  max-width: none;
+}
+body .route-app .route-title-actions > :is(a, button, details) {flex: 0 0 auto;}
+body .route-app[data-shell=app] :is(.route-title, .route-hero) {
+  padding: 8px 0 12px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+body .route-app[data-shell=app] :is(.route-title, .route-hero) h1 {font-size: 28px; line-height: 1.2; margin: 0;}
+body .route-app[data-shell=app] :is(.route-title, .route-hero) p {margin-top: 4px; font-size: 14px;}
+body .route-app[data-shell=app] .route-section {padding: var(--ui-panel-padding);}
+body .route-app :is(.route-section, .institution-workspace) h2 {font-size: 18px; line-height: 1.3; margin: 0;}
+body .route-app .section-heading {align-items: center; margin-bottom: 12px;}
+body .route-app .section-kicker {font-size: 11px; letter-spacing: .06em;}
+body .route-app .workspace-directory-title {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;}
+body .route-app .workspace-directory-title > div:first-child {order:0;min-width:0;}
+body .route-app .workspace-directory-title > .route-title-actions {order:1;flex:0 0 auto;}
+body .route-app .workspace-directory-title > .route-title-actions {display: flex; flex-wrap: wrap; justify-content: end;}
+body .route-app .workspace-new-menu {order: 1;}
+body .route-app .workspace-new-menu > summary {min-height: var(--ui-control-height);}
+
+/* Workspaces contains separate team, project and research sections. */
+body .route-app .workspace-project-section #workspace-projects-heading {
+  position: static;
+  margin-bottom: 4px;
+}
+body .route-app .workspace-area-list {max-width:none;width:100%;}
+body .route-app .workspace-kind-tabs {display:flex;gap:4px;overflow-x:auto;margin:0 0 16px;border-bottom:1px solid var(--line);scrollbar-width:thin;}
+body .route-app .workspace-kind-tabs a {display:inline-flex;align-items:center;flex:0 0 auto;min-height:44px;padding:6px 14px;border-bottom:2px solid transparent;color:var(--muted);font-weight:600;text-decoration:none;}
+body .route-app .workspace-kind-tabs a[aria-selected=true] {border-color:var(--green);color:var(--green);}
+body .route-app .workspace-kind-tabs a:focus-visible {outline:2px solid var(--green);outline-offset:-3px;}
+body .route-app #workspace-content {display:grid;gap:16px;min-width:0;}
+body .route-app #workspace-content > .route-section {margin:0;}
+body .route-app .workspace-project-actions {display:flex;flex-wrap:wrap;align-items:center;justify-content:end;gap:8px;}
+body .route-app .workspace-directory-count {margin:4px 0 0;font-size:14px;color:var(--muted);}
+body .route-app .workspace-directory-note {margin:8px 0 12px;color:var(--muted);font-size:13px;}
+body .route-app .workspace-notebook-filter {display:flex;flex-wrap:wrap;align-items:end;gap:8px;margin-bottom:10px;}
+body .route-app .workspace-notebook-filter label {display:grid;gap:4px;min-width:0;font-size:12px;font-weight:600;}
+body .route-app .workspace-notebook-filter label:first-child {flex:1 1 220px;max-width:none;}
+body .route-app .workspace-notebook-filter input {width:100%;max-width:none;}
+body .route-app .workspace-notebook-filter label > span {text-transform:none;}
+body .route-app .workspace-notebook-filter > button {width:auto;flex:0 0 auto;}
+body .route-app .workspace-notebook-list {border:1px solid var(--line);border-radius:6px;overflow:hidden;}
+body .route-app :is(.workspace-notebook-header,.workspace-notebook-row) {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:16px;align-items:center;padding:10px 12px;}
+body .route-app .workspace-notebook-header {background:var(--surface-2);color:var(--muted);font-size:12px;font-weight:650;}
+body .route-app .workspace-notebook-row {border-top:1px solid var(--line);font-size:14px;}
+body .route-app .workspace-notebook-row > div {min-width:0;overflow-wrap:anywhere;}
+body .route-app .workspace-notebook-list :is([role=cell],[role=columnheader]) {text-align:left;}
+body .route-app .workspace-notebook-row small {display:block;color:var(--muted);font-size:12px;margin-top:3px;}
+@media(max-width:600px) {
+  body .route-app .workspace-notebook-header {display:none;}
+  body .route-app .workspace-notebook-row {grid-template-columns:minmax(0,1fr);gap:6px;}
+  body .route-app .workspace-project-actions {justify-content:start;}
+}
+body .route-app .account-settings-title {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;}
+body .route-app .account-settings-title > div:first-child {order:0;min-width:0;}
+body .route-app .account-settings-title > .scoped-actions {order:1;flex:0 0 auto;}
+body .route-app .workspace-project-count {margin: 0; font-size: 14px;}
+body .route-app .view-toggle {padding: 2px; gap: 2px; border-radius: 6px;}
+body .route-app .view-toggle a {min-height: 32px; padding: 4px 10px; font-size: 13px; font-weight: 600;}
+body .route-app .workspace-filter-bar {margin-bottom: 12px;}
+body .route-app .workspace-filter-bar label span {font-size: 12px; text-transform: none;}
+body .route-app .project-detail-header,
+body .route-app .project-detail-row {gap: 16px; padding: 10px 12px;}
+body .route-app .project-detail-row {align-items: start;}
+body .route-app .project-detail-row > [role=cell]:nth-child(3) {display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;}
+body .route-app .project-detail-row > [role=cell]:nth-child(3) > details {flex-basis:100%;}
+body .route-app .project-detail-row .project-resume-link {display:inline-flex;align-items:center;min-height:32px;padding:4px 0;font-size:12px;}
+body .route-app .project-institution-links {gap: 6px;}
+body .route-app .project-institution-links a {min-height: 32px; padding: 5px 8px; font-size: 12px; border-radius: 5px;}
+body .route-app .project-detail-row [role=cell] > details > summary {min-height: 32px; padding-block: 5px; font-size: 12px;}
+body .route-app .workspace-saved-views a {font-size: 14px; font-weight: 500;}
+
+/* Align names, metadata, and row actions across the entire account list. */
+body .route-app .iw-account-directory {gap: 12px;}
+body .route-app .iw-account-list {width: 100%; max-width: none; margin: 0;}
+body .route-app .iw-account-list li {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) minmax(160px, .65fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 0;
+}
+body .route-app .iw-account-list .iw-account-name {font-weight: 600; text-decoration: none;}
+body .route-app .iw-account-list .iw-account-name:hover {text-decoration: underline;}
+body .route-app .iw-account-list span {margin: 0; font-size: 13px;}
+body .route-app .iw-account-list .secondary-action {min-width: 100px; justify-self: end; color: var(--ink);}
+body .route-app .iw-account-directory > details {font-size: 13px;}
+
+/* Header navigation and utility actions use the same compact geometry. */
+body .route-app .app-topbar {gap: 6px 12px; padding-block: 8px;}
+body .route-app .topbar-actions {gap: 6px;}
+body .route-app .topbar-actions > :is(a, button) {min-height: var(--ui-control-height);}
+body .route-app .topbar-actions > .app-console-topbar,
+body .route-app .topbar-actions > .topbar-settings {min-width: var(--ui-control-height);}
+body .route-app .app-navigation-menu > summary {min-height: var(--ui-control-height); padding: 8px 12px; font-size: 14px;}
+body .route-app .app-view-switcher a {min-height: 36px; padding: 6px 10px; border-radius: 6px; font-size: 13px; font-weight: 600;}
+body .route-app .workspace-demo-banner {font-size: 12px;}
+body .route-app .workspace-demo-banner a {min-height: 32px;}
+body .route-app .account-portfolio {width:100%; margin:0; font-family:var(--font-sans);}
+body .route-app .account-portfolio h1 {font-size:28px;}
+body .route-app .account-portfolio h2 {font-size:18px;}
+body .route-app .ap-panel {padding:var(--ui-panel-padding); border-radius:6px;}
+body .route-app [data-shared-page-content] > :is(.framework-workspace,.publication-studio,.rl-root) {width:100%;max-width:none;margin:0;}
+body .route-app .account-portfolio :is(button, input, select) {min-height:var(--ui-control-height); font-size:14px; border-radius:6px;}
+
+@media (max-width: 760px), (pointer: coarse) {
+  :root {--ui-control-height: 44px;}
+  body .route-app :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]), select) {font-size: 16px;}
+  body .route-app .view-toggle a,
+  body .route-app .project-institution-links a,
+  body .route-app .project-detail-row [role=cell] > details > summary {min-height: 44px;}
+}
+@media (max-width: 760px) {
+  :root {--ui-panel-padding: 12px;}
+  body .route-app .workspace-directory-title[data-workspace-type=personal] > .route-title-actions {display: flex;}
+  body .route-app .workspace-directory-title > .route-title-actions {justify-content: start; grid-column: 1;}
+  body .route-app .iw-account-list li {grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding-block: 10px;}
+  body .route-app .iw-account-list .iw-account-name {grid-column: 1;}
+  body .route-app .iw-account-list span {grid-column: 1;}
+  body .route-app .iw-account-list .secondary-action {grid-column: 2; grid-row: 1 / span 2; min-width: 88px;}
+}
+
+/* Account selection stays separate from team and page navigation. */
+body .route-app .workspace-switcher-menu {width: min(384px, calc(100vw - 28px));grid-template-rows: auto minmax(0, 1fr) auto;overflow: hidden;}
+body .route-app .switcher-account-list {min-height: 0;max-height: min(400px, 50vh);overflow-y: auto;overscroll-behavior: contain;}
+body .route-app .switcher-menu-footer {border-block-start: 1px solid var(--line);margin-block-start: 6px;padding-block-start: 4px;}
+body .route-app .switcher-account-list a[aria-current="true"] {background: var(--surface-2);box-shadow: inset 3px 0 var(--green);}
+body .route-app .switcher-link strong {white-space: normal;line-height: 1.35;}
+body .route-app .team-account-group + .team-account-group {margin-block-start: 20px;}
+body .route-app .team-account-group > h2 {margin: 0 0 8px;}
+body .route-app .team-parent-path {color: var(--muted);}
+body .route-app .switcher-link {grid-template-columns: 28px minmax(0, 1fr) auto;gap: 8px;}
+body .route-app .switcher-link .switcher-avatar svg {width: 16px;height: 16px;}
+body .route-app .switcher-role {border: 1px solid var(--line);border-radius: 4px;padding: 2px 5px;font-size: 11px;line-height: 1.4;color: var(--ink);white-space: nowrap;}
+body .route-app .account-ownership-summary {display: grid;grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));gap: 8px 16px;margin: 0 0 16px;padding-block-end: 12px;border-block-end: 1px solid var(--line);}
+body .route-app .account-ownership-summary dt {font-size: 12px;color: var(--muted);}
+body .route-app .account-ownership-summary dd {margin: 3px 0 0;font-weight: 600;overflow-wrap: anywhere;}
+
+/* Account identity and utilities form one row; destinations form a ribbon. */
+body .route-app .app-topbar {grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;}
+body .route-app .app-topbar .workspace-switcher {grid-column:1;grid-row:1;min-width:0;justify-self:start;max-width:100%;}
+body .route-app .app-topbar .topbar-actions {grid-column:2;grid-row:1;display:flex;gap:6px;align-items:center;}
+body .route-app .topbar-actions > :is([data-workspace-search-launcher],[data-app-console-launcher],.topbar-settings) {box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;min-width:44px;max-width:44px;height:44px;min-height:44px;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--surface-2);color:var(--ink);}
+body .route-app .topbar-actions > :is([data-app-console-launcher],.topbar-settings) span {display:none;}
+body .route-app .topbar-actions > :is(button,a) svg {width:18px;height:18px;flex:0 0 18px;}
+body .route-app .topbar-actions > .topbar-sign-in {height:44px;min-height:44px;padding:0 12px;white-space:nowrap;}
+body .route-app .app-topbar .app-view-switcher {position:relative;grid-column:1 / -1;grid-row:2;justify-self:stretch;display:flex;align-items:center;flex-wrap:wrap;gap:4px;width:100%;padding-top:4px;border-top:1px solid var(--line);border-radius:0;}
+body .route-app .workspace-switcher summary {width:min(100%,520px);}
+body .route-app .app-view-switcher > a,body .route-app .app-view-switcher .app-navigation-menu > summary {display:inline-flex;align-items:center;gap:6px;box-sizing:border-box;min-height:40px;padding:6px 10px;border:0;border-radius:6px;font-size:13px;font-weight:600;line-height:1.4;}
+body .route-app .app-navigation-menu {position:static;}
+body .route-app .app-navigation-menu > summary {background:transparent;color:var(--ink);}
+body .route-app .app-navigation-menu[open] > summary,body .route-app .app-navigation-menu > summary:hover {background:var(--green-soft);color:var(--green);}
+body .route-app .app-navigation-options {left:0;right:auto;top:calc(100% + 4px);width:min(620px,100%);max-height:calc(100dvh - 160px);grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+body .route-app .app-navigation-options section {display:grid;align-content:start;min-width:0;}
+body .route-app .app-navigation-options h2 {font-size:12px;line-height:1.4;color:var(--muted);margin:4px 10px;}
+body .route-app .app-navigation-options section > :is(a,button) {display:flex;align-items:center;gap:8px;box-sizing:border-box;width:100%;min-height:44px;padding:8px 10px;border:0;border-radius:5px;background:transparent;color:var(--ink);font-size:14px;font-weight:500;text-align:left;text-decoration:none;}
+body .route-app .app-navigation-options section > :is(a,button):hover {background:var(--green-soft);}
+body .route-app .app-navigation-options .mobile-navigation-destinations {display:none;}
+body .route-app .settings-administration {display:flex;flex-wrap:wrap;gap:8px;margin-block:0 16px;}
+body .route-app .settings-administration a {display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--line);border-radius:6px;padding:6px 12px;color:var(--green);text-decoration:none;}
+body .route-app :is(#memberships,#invitations) .member-list {display:block;}
+body .route-app :is(#memberships,#invitations) .member-list > div {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:4px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;}
+body .route-app :is(#memberships,#invitations) .member-list strong {font-size:14px;}
+body .route-app :is(#memberships,#invitations) .member-list span {font-size:13px;white-space:nowrap;}
+body .route-app #memberships .member-list a {display:inline-flex;align-items:center;min-height:44px;}
+body .route-app .settings-nav {flex-wrap:wrap;overflow:visible;gap:4px;}
+body .route-app .settings-nav a {box-sizing:border-box;min-height:44px;padding:6px 10px;font-size:14px;font-weight:600;}
+body .route-app .account-context-setup {margin-block:16px;max-width:900px;}
+body .route-app .account-context-page {--ap-panel:var(--surface);--ap-border:var(--line);--ap-control-border:var(--line);--ap-text:var(--ink);--ap-muted:var(--muted);--ap-accent:var(--green);}
+body .route-app .account-context-setup form {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+body .route-app .account-context-setup form > :is(p,div) {grid-column:1 / -1;}
+body .route-app .account-context-setup label {display:grid;gap:6px;min-width:0;}
+body .route-app .account-context-setup pre {white-space:pre-wrap;overflow-wrap:anywhere;}
+@media(max-width:760px) {
+  body .route-app .app-view-switcher > a,body .route-app .app-view-switcher .app-navigation-menu > summary {min-height:44px;padding-inline:8px;}
+  body .route-app .app-navigation-options {grid-template-columns:minmax(0,1fr);}
+  body .route-app .app-navigation-options .mobile-navigation-destinations {display:grid;}
+  body .route-app .app-view-switcher > .desktop-workspace-link {display:none;}
+  body .route-app .account-context-setup form {grid-template-columns:minmax(0,1fr);}
+}
+@media(max-width:600px) {
+  body .route-app .settings-nav {display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:thin;}
+  body .route-app .settings-nav a {justify-content:flex-start;flex:0 0 auto;white-space:nowrap;}
+}
+
+/* Read-only capabilities share the shell and keep their own bounded workspace. */
+body .route-app .app-navigation-menu > summary[aria-current=page] {background:var(--green-soft);color:var(--green);}
+body .route-app .licensing-page {max-width:none;margin:0;padding:0;color:var(--ink);}
+body .route-app .licensing-page .route-panel {margin:12px 0;padding:var(--ui-panel-padding);border-radius:6px;}
+body .route-app .licensing-page .route-title h1 {font-size:28px;line-height:1.2;}
+body .route-app .licensing-nav {gap:6px 16px;margin:12px 0;}
+body .route-app .licensing-nav a {display:inline-flex;align-items:center;min-height:40px;color:var(--green);}
+body .route-app .embedded-framework-document {min-width:0;max-width:100%;}
+body .route-app .embedded-framework-document > :is(h1,h2,p,table,ul,ol) {max-width:100%;}
+body .route-app .embedded-framework-document > h1 {font-size:28px;line-height:1.2;}
+body .route-app .embedded-framework-document a:any-link {color:var(--green);}
+body .route-app .public-resource-library {padding:0;max-width:none;}
+body .route-app .public-library-views {display:flex;flex-wrap:wrap;gap:4px 12px;margin-block:8px 12px;}
+body .route-app .public-library-views a {display:inline-flex;align-items:center;min-height:44px;color:var(--green);}
+body .route-app [data-public-library-search] {display:grid;gap:12px;}
+body .route-app [data-public-library-search] label {display:grid;gap:6px;min-width:0;}
+body .route-app [data-public-library-filters] {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+body .route-app .public-library-layout {display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:16px;align-items:start;}
+body .route-app .public-library-list {list-style:none;padding:0;margin:0;}
+body .route-app .public-library-list li {margin:0;border-block-end:1px solid var(--line);}
+body .route-app .public-library-list button {display:grid;gap:4px;width:100%;min-height:44px;padding:10px 8px;border:0;border-radius:0;background:transparent;color:var(--ink);text-align:left;line-height:1.45;}
+body .route-app .public-library-list button:is(:hover,[aria-pressed=true]) {background:var(--green-soft);}
+body .route-app .public-library-list :is(span,small) {color:var(--muted);font-size:13px;}
+body .route-app .public-library-metadata {display:grid;gap:8px;}
+body .route-app .public-library-metadata > div {display:grid;grid-template-columns:100px minmax(0,1fr);gap:10px;border-block-end:1px solid var(--line);padding-block:6px;}
+body .route-app .public-library-metadata dt {font-weight:600;}
+body .route-app .public-library-metadata dd {margin:0;}
+@media(max-width:760px){body .route-app .public-library-layout,body .route-app [data-public-library-filters] {grid-template-columns:minmax(0,1fr);}}
+/* Public lists share shell action colors and use their full result column. */
+body .route-app .public-resource-library .primary-action:not(:disabled) {background:var(--green);border-color:var(--green);color:var(--app-on-accent);}
+body .route-app .public-library-list,body .route-app .public-library-list li {max-width:none;width:100%;padding:0;}
+body .route-app .public-library-list button {justify-content:stretch;justify-items:start;}
+body .route-app .public-library-list button > * {width:100%;}
+body .route-app .app-view-switcher .app-navigation-menu > summary > span {display:inline;}
+body .route-app .public-library-views a[aria-current=page] {font-weight:650;text-decoration:underline;text-underline-offset:5px;}
+body .route-app .public-library-filter-options > summary {display:flex;align-items:center;min-height:40px;cursor:pointer;color:var(--green);font-size:14px;font-weight:600;}
+body .route-app .public-library-filter-options > summary::before {content:'›';display:inline-block;margin-inline-end:8px;font-size:20px;}
+body .route-app .public-library-filter-options[open] > summary::before {transform:rotate(90deg);}
+body .route-app .public-library-filter-options[open] [data-public-library-filters] {padding-block:8px;}
+/* Account destinations and compact, independently anchored ribbon menus. */
+body .route-app .app-view-switcher .desktop-workspace-link {display:inline-flex;}
+body .route-app .app-view-switcher .ribbon-search {display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;min-width:44px;max-width:44px;min-height:44px;padding:0;border:1px solid var(--line);background:transparent;color:var(--ink);}
+body .route-app .app-view-switcher .ribbon-search svg {width:18px;height:18px;}
+body .route-app .app-view-switcher .app-navigation-menu {position:relative;}
+body .route-app .app-view-switcher .app-navigation-options {display:grid;grid-template-columns:minmax(0,1fr);left:0;right:auto;top:calc(100% + 4px);width:288px;max-width:calc(100vw - 28px);max-height:min(490px,calc(100dvh - 190px));padding:5px;gap:1px;}
+body .route-app .app-view-switcher .app-navigation-options > :is(a,button) {display:flex;justify-content:flex-start;align-items:center;gap:9px;box-sizing:border-box;width:100%;min-height:40px;margin:0;padding:7px 10px;border:0;border-radius:4px;background:transparent;color:var(--ink);font:500 14px/1.35 var(--app-font-sans,system-ui,sans-serif);text-align:left;text-decoration:none;}
+body .route-app .app-view-switcher .app-navigation-options > :is(a,button):hover {background:var(--green-soft);}
+body .route-app .app-navigation-options > :is(a,button) svg {flex:0 0 18px;width:18px;height:18px;}
+body .route-app .app-view-switcher [data-navigation-cluster=help] .app-navigation-options {left:auto;right:0;}
+body .route-app .topbar-settings[aria-pressed=true] {color:var(--green);background:var(--green-soft);}
+@media(max-width:760px){body .route-app .app-view-switcher .app-navigation-menu {position:static;}body .route-app .app-view-switcher .app-navigation-options {left:0;right:auto;top:calc(100% + 4px);width:min(360px,100%);}body .route-app .app-view-switcher [data-navigation-cluster=help] .app-navigation-options {left:0;right:auto;}}
+body .route-app .workspace-switcher-menu {width:min(360px,calc(100vw - 28px));padding:6px;}
+body .route-app .workspace-switcher-menu .switcher-link {text-align:left;justify-content:start;min-height:44px;padding:6px 8px;}
+body .route-app .topbar-settings[aria-expanded=true] {color:var(--green);background:var(--green-soft);}
+body .route-app .project-analysis-navigation {display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px 14px;border-block-end:1px solid var(--line);background:var(--surface);}
+body .route-app .project-analysis-navigation a {display:inline-flex;align-items:center;min-height:40px;padding:6px 10px;border-radius:5px;color:var(--green);font-size:13px;text-decoration:none;}
+body .route-app .project-analysis-navigation a:hover {background:var(--green-soft);}
+body .route-app [data-account-portfolio-settings] > label {display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;}
+body .route-app [data-account-portfolio-settings] input[type=checkbox] {width:18px;height:18px;}
+body .route-app .project-analysis-navigation {min-width:0;}
+@media(max-width:760px){body .route-app .project-analysis-navigation {flex-wrap:nowrap;overflow-x:auto;}body .route-app .project-analysis-navigation a {flex:0 0 auto;white-space:nowrap;}}
+
+body .route-app .team-directory-location {display: grid; gap: 4px; max-width: 24rem; font-size: .875rem;}
+
+
+
+/* Keep the selected account and its type visible beside the location controls. */
+.workspace-scope-navigation {display:flex;flex-direction:column;gap:.5rem;margin:.75rem 0 1rem;padding:.75rem 0;border-block:1px solid var(--theme-foreground-faintest,#dce1e8);}
+.workspace-scope-navigation>div {display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .85rem;}
+.workspace-scope-navigation span {min-width:12rem;font-size:.8rem;color:var(--theme-foreground-muted,#606d80);}
+.workspace-scope-navigation a {display:inline-flex;align-items:center;min-height:2.25rem;font-size:.9rem;}
+.workspace-scope-navigation a[aria-current=page] {font-weight:650;text-decoration:underline;text-underline-offset:.3em;}
+.project-work-area-picker {display:flex;flex-direction:column;gap:0;border-block:1px solid var(--line);}
+.project-work-area-picker>a {display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3rem;padding:.5rem .75rem;border-bottom:1px solid var(--line);}
+.project-work-area-picker>a:last-child {border-bottom:0;}
+.project-work-area-picker span {color:var(--muted);font-size:.85rem;}
+@media(max-width:600px) {
+ body .route-app .app-topbar .workspace-switcher {grid-column:1 / -1;grid-row:1;width:100%;}
+ body .route-app .app-topbar .workspace-switcher summary {width:100%;}
+ body .route-app .app-topbar .topbar-actions {grid-column:1 / -1;grid-row:2;justify-content:space-between;}
+ body .route-app .app-topbar .app-view-switcher {grid-column:1 / -1;grid-row:3;}
+}
