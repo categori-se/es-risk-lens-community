@@ -2,10 +2,10 @@
   "format": "risk-lens-public-source",
   "schemaVersion": 1,
   "package": "@categori/es-risk-lens-community",
-  "version": "0.2.0-preview.1",
+  "version": "0.2.0-preview.2",
   "status": "source-preview",
   "license": "Apache-2.0",
-  "publicationAuthorization": "Owner requested public Risk Lens architecture/source publication on 2 December 2026.",
+  "publicationAuthorization": "Owner requested updating the corresponding Risk Lens GitHub repositories on 4 December 2026.",
   "dataBoundary": {
     "freshDeploymentsStartEmpty": true,
     "hostedAndDemonstrationDatasetsBundled": false,
@@ -14,7 +14,7 @@
     "credentialsAndHostedBindingsBundled": false,
     "testFixtures": "Fabricated technical fixtures only; no professional or model-quality acceptance claimed."
   },
-  "sourceTreeSha256": "71b927967927088326f11d5c13dac430c62c69c07f1a3c27ffb18df851d95632",
+  "sourceTreeSha256": "215f821db25308a7782c8cffdffa9da8789b3b680591a0b93c7cbda13def95ab",
   "files": [
     {
       "path": "ACKNOWLEDGEMENTS.md",
@@ -83,18 +83,18 @@
     },
     {
       "path": "package-lock.json",
-      "bytes": 117018,
-      "sha256": "a1ad08c05d26c8f517d25433db792a3d7bc0583ccc602962e19cfcf3ce383974"
+      "bytes": 116900,
+      "sha256": "ee89f174c6d5c840d9bd1a5348fed637eb7348050d50650e636adfeb468cba7d"
     },
     {
       "path": "package.json",
-      "bytes": 1053,
-      "sha256": "d4d5e153fdec9b09bcb2153c92233ce864c223f837122697fe4ff3a75e3cbb7b"
+      "bytes": 1246,
+      "sha256": "e0b217be0967b3889a30308a1d0512e37f4a8bfee2ab086857effcf1fd431f4f"
     },
     {
       "path": "server/local-workspace.mjs",
-      "bytes": 220263,
-      "sha256": "626b6e58ab3f10c4f5cf6447a8b0083f345e3a5ada4fea63a53b3f8be29d7aaf"
+      "bytes": 221200,
+      "sha256": "03b4abd377bd5ea5bf4d6fc2f23ece4a9ccc9a1468f7fe948a83eb2ebcefb541"
     },
     {
       "path": "src/components/account-context-page.js",
@@ -578,8 +578,8 @@
     },
     {
       "path": "src/styles/document-context.css",
-      "bytes": 2805,
-      "sha256": "8ea1041a15e1370ce1aabafa0bfb20b2da1ea5c2f11e0e9835fd889b5c13e5a8"
+      "bytes": 3652,
+      "sha256": "bbc60e2124d00a427fbd84a89029a52ba23adcb7e86a73e3542486e44a4f6ab3"
     },
     {
       "path": "src/styles/engagement-workspace.css",
