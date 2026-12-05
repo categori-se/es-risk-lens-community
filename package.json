@@ -1,6 +1,6 @@
 {
   "name": "@categori/es-risk-lens-community",
-  "version": "0.2.0-preview.6",
+  "version": "0.2.0-preview.7",
   "private": false,
   "type": "module",
   "description": "Local application and command line for environmental and social risk review, evidence and management planning.",
@@ -37,7 +37,7 @@
     "test:installation": "node tools/check-installation.mjs"
   },
   "dependencies": {
-    "@categori/es-risk-lens-core": "git+https://github.com/categori-se/es-risk-lens-core.git#33acb4fdc3dd76769b1edaaf8d4c7dbd0ba30cee"
+    "@categori/es-risk-lens-core": "git+https://github.com/categori-se/es-risk-lens-core.git#98be5bb630c913f030109582a570c28fed803652"
   },
   "overrides": {
     "exceljs": {

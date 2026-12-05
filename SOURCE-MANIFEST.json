@@ -2,10 +2,10 @@
   "format": "risk-lens-public-source",
   "schemaVersion": 1,
   "package": "@categori/es-risk-lens-community",
-  "version": "0.2.0-preview.6",
+  "version": "0.2.0-preview.7",
   "status": "source-preview",
   "license": "Apache-2.0",
-  "publicationAuthorization": "Owner-authorized exact public Core preview 6 dependency update on 5 December 2026; no hosted or customer data.",
+  "publicationAuthorization": "Owner-authorized neutral directory metadata paging, session-safe caching and local search preview update on 5 December 2026; no hosted or customer data.",
   "dataBoundary": {
     "freshDeploymentsStartEmpty": true,
     "hostedAndDemonstrationDatasetsBundled": false,
@@ -14,7 +14,7 @@
     "credentialsAndHostedBindingsBundled": false,
     "testFixtures": "Fabricated technical fixtures only; no professional or model-quality acceptance claimed."
   },
-  "sourceTreeSha256": "f815c3f5ed9faaacbbd22771631a44aec95ffa2d95257513d6be8aa11c9eb7cc",
+  "sourceTreeSha256": "a5e08b985ae755fbe2f4b3040385eee4d97a407f8079362e1cacd059cc7125fd",
   "files": [
     {
       "path": "ACKNOWLEDGEMENTS.md",
@@ -84,12 +84,12 @@
     {
       "path": "package-lock.json",
       "bytes": 116900,
-      "sha256": "4298770aaad5122d1323be093b280b7420c3137714a83d50df22f5d1511d59fb"
+      "sha256": "82e969fd29d955bb9a8cd17bfb00593213125b5c2d4fce0b7f07a8b933b14ba5"
     },
     {
       "path": "package.json",
       "bytes": 1246,
-      "sha256": "8e4a72d57fdb9e3101c9fdba1f82e894c28754f317890fd6042e4febbc346694"
+      "sha256": "afde04a1555625e235ba4fdc0957ae322774f87d1b0f03b466457e2fe809c912"
     },
     {
       "path": "server/local-workspace.mjs",
@@ -193,8 +193,8 @@
     },
     {
       "path": "src/components/document-search.js",
-      "bytes": 4820,
-      "sha256": "fc8e14d2085041dd70c8fbab8f0bd9e126530d809ce1d4f85198391e81e78579"
+      "bytes": 5874,
+      "sha256": "23bd575c9a7e7f70854919b2fcdea902fabc8f7446959e05c5fdd2286c91446d"
     },
     {
       "path": "src/components/engagement-assessment-views.js",
@@ -553,8 +553,8 @@
     },
     {
       "path": "src/components/workspace-search.js",
-      "bytes": 4913,
-      "sha256": "66da28cbfda3150be1bcb95bd846a28a529eabbf3e7f4647ae929ce9a931b5ce"
+      "bytes": 5230,
+      "sha256": "330059b471d65edb6017cd6bec3134521ce8a67e6250130ab76d3cd5f9e82cc0"
     },
     {
       "path": "src/lib/workspace-contracts.js",
