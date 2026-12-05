@@ -2,10 +2,10 @@
   "format": "risk-lens-public-source",
   "schemaVersion": 1,
   "package": "@categori/es-risk-lens-community",
-  "version": "0.2.0-preview.4",
+  "version": "0.2.0-preview.5",
   "status": "source-preview",
   "license": "Apache-2.0",
-  "publicationAuthorization": "Owner-authorized public neutral Risk Lens filing-aware source update on 4 December 2026; no hosted or customer data.",
+  "publicationAuthorization": "Owner-authorized neutral Risk Lens capture, transport and transaction-generation software update on 5 December 2026; no hosted or customer data.",
   "dataBoundary": {
     "freshDeploymentsStartEmpty": true,
     "hostedAndDemonstrationDatasetsBundled": false,
@@ -14,7 +14,7 @@
     "credentialsAndHostedBindingsBundled": false,
     "testFixtures": "Fabricated technical fixtures only; no professional or model-quality acceptance claimed."
   },
-  "sourceTreeSha256": "6c72f517e5fa6d342458c69a8991748a8aaef5cff8f0b8a803d68cbe6472c857",
+  "sourceTreeSha256": "6b974b3b0eb5225439150932ba74f0cfdaf51ae2db79f0a572c72774332646c4",
   "files": [
     {
       "path": "ACKNOWLEDGEMENTS.md",
@@ -84,17 +84,17 @@
     {
       "path": "package-lock.json",
       "bytes": 116900,
-      "sha256": "e7c62c6361a7dce7cd24f1e46982941cd2485b4f70e85576004f7cc7b20b94af"
+      "sha256": "1948a44c7163dc12ced54f196583bdea566a2bca98612968da7a80ddaf1970bb"
     },
     {
       "path": "package.json",
       "bytes": 1246,
-      "sha256": "01c16e1220738ac66347afa0b1e871670e7046b181f501e59b2bd91399607d7e"
+      "sha256": "1085bf39938871724376635a822f15f11afe173507c3a9dece29f15f9845a55f"
     },
     {
       "path": "server/local-workspace.mjs",
-      "bytes": 221360,
-      "sha256": "3ca09af2015cd660cd20861672020b52a46ad7e47f27463fb4661a2e0b27eec3"
+      "bytes": 221401,
+      "sha256": "c8ad65f2cf522c4bfb379e126a386fcfaa58ac6b2fb6d6e8bea787b1358fbd36"
     },
     {
       "path": "src/components/account-context-page.js",
