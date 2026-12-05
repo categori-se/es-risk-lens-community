@@ -2,10 +2,10 @@
   "format": "risk-lens-public-source",
   "schemaVersion": 1,
   "package": "@categori/es-risk-lens-community",
-  "version": "0.2.0-preview.2",
+  "version": "0.2.0-preview.3",
   "status": "source-preview",
   "license": "Apache-2.0",
-  "publicationAuthorization": "Owner requested updating the corresponding Risk Lens GitHub repositories on 4 December 2026.",
+  "publicationAuthorization": "User-authorized corresponding GitHub software update; policy terminology and provenance presentation only. Institutional/project datasets and four maintained policy models remain excluded.",
   "dataBoundary": {
     "freshDeploymentsStartEmpty": true,
     "hostedAndDemonstrationDatasetsBundled": false,
@@ -14,7 +14,7 @@
     "credentialsAndHostedBindingsBundled": false,
     "testFixtures": "Fabricated technical fixtures only; no professional or model-quality acceptance claimed."
   },
-  "sourceTreeSha256": "215f821db25308a7782c8cffdffa9da8789b3b680591a0b93c7cbda13def95ab",
+  "sourceTreeSha256": "71c718d59c70171caf837360c2c1a55feb78212ca8ed30ef55d898e70d70b8c9",
   "files": [
     {
       "path": "ACKNOWLEDGEMENTS.md",
@@ -84,12 +84,12 @@
     {
       "path": "package-lock.json",
       "bytes": 116900,
-      "sha256": "ee89f174c6d5c840d9bd1a5348fed637eb7348050d50650e636adfeb468cba7d"
+      "sha256": "e2b4ba11da45e006223901b13c439044b7359ba4c494eb2ac02fae8b091acce7"
     },
     {
       "path": "package.json",
       "bytes": 1246,
-      "sha256": "e0b217be0967b3889a30308a1d0512e37f4a8bfee2ab086857effcf1fd431f4f"
+      "sha256": "782865bd5f57a88726b34063d151faffb4ab6f05a385239da39305fed3a652a4"
     },
     {
       "path": "server/local-workspace.mjs",
@@ -258,8 +258,8 @@
     },
     {
       "path": "src/components/framework-workspace.js",
-      "bytes": 49254,
-      "sha256": "c5947bf6900b5208e9c78ebd0e3af94fc2381fd71526682c3c6c44c4a1fed75e"
+      "bytes": 49305,
+      "sha256": "0cfb817b08e0f9ce96dc70a432f93815c3c230ad332cae76c8dc504c58453d1e"
     },
     {
       "path": "src/components/gap-report-view.js",
@@ -318,8 +318,8 @@
     },
     {
       "path": "src/components/local-workspace.js",
-      "bytes": 66384,
-      "sha256": "8b3b274896fa6d0575b84a41dc2bc2655c64f3eded884b9777887f835400b1fe"
+      "bytes": 66385,
+      "sha256": "d22cb85225dcd04da2d461517f75afecfc66fb4308eeef4243f7df28f45b1627"
     },
     {
       "path": "src/components/master-compliance.js",
